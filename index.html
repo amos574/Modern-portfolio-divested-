@@ -15,16 +15,24 @@
         <span class="logo-mark">&lt;/&gt;</span> Amos<span>.dev</span>
       </a>
 
-      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+      <div class="nav-controls">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle Dark/Light Theme">
+          <span id="theme-icon">🌙</span>
+        </button>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
 
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Stack</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#github-repos">GitHub Repos</a></li>
         <li><a href="#contact" class="nav-cta">Hire Me</a></li>
       </ul>
     </nav>
@@ -63,18 +71,19 @@
     <!-- Core Tech Stack Strip -->
     <section id="skills" class="skills-strip">
       <div class="container skills-inner">
-        <span class="skills-label">CORE STACK</span>
+        <span class="skills-label">TOOLS &amp; STACK</span>
         <div class="skills-list">
-          <span class="skill-chip">HTML5 &amp; Modern CSS</span>
-          <span class="skill-chip">Vanilla JavaScript (ES6+)</span>
+          <span class="skill-chip">HTML &amp; CSS</span>
+          <span class="skill-chip">JavaScript</span>
           <span class="skill-chip">Firebase &amp; PWAs</span>
-          <span class="skill-chip">Google Apps Script</span>
-          <span class="skill-chip">REST APIs &amp; Git</span>
+          <span class="skill-chip">Google Apps Script &amp; Sheets</span>
+          <span class="skill-chip">PowerShell &amp; Git</span>
+          <span class="skill-chip">OBS Studio &amp; Web Audio</span>
         </div>
       </div>
     </section>
 
-    <!-- Dynamic Projects Section -->
+    <!-- Dynamic Featured Projects Section (Week 2) -->
     <section id="projects" class="projects-section">
       <div class="container">
         <div class="section-header">
@@ -83,7 +92,6 @@
           <p>Filter by technology stack to explore live deployments and automation tools.</p>
         </div>
 
-        <!-- Category Filter Buttons -->
         <div class="filter-bar" id="filter-bar">
           <button class="filter-btn active" data-filter="All">All Projects</button>
           <button class="filter-btn" data-filter="Firebase">Firebase / PWA</button>
@@ -91,8 +99,34 @@
           <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
         </div>
 
-        <!-- Cards rendered dynamically by script.js -->
         <div class="projects-grid" id="projects-container"></div>
+      </div>
+    </section>
+
+    <!-- Live GitHub Repositories Section (Week 3) -->
+    <section id="github-repos" class="repos-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">LIVE GITHUB API FEED</span>
+          <h2>My GitHub Repos</h2>
+          <p>Public repositories fetched live from <code>api.github.com/users/amos574/repos</code>.</p>
+        </div>
+
+        <!-- Stretch Goal: Dynamic Language Filter Dropdown -->
+        <div class="repo-controls">
+          <label for="language-filter" class="sr-only">Filter by language</label>
+          <select id="language-filter" class="language-select" aria-label="Filter repositories by programming language">
+            <option value="All">All Languages</option>
+          </select>
+        </div>
+
+        <!-- Loading & Error Status Message -->
+        <div id="repos-status" class="repos-status" role="status" aria-live="polite">
+          Loading repositories from GitHub...
+        </div>
+
+        <!-- Live Repo Cards Container -->
+        <div class="repos-grid" id="repos-container"></div>
       </div>
     </section>
 
@@ -113,7 +147,7 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Amos Solomanraj Nadar &bull; Zunaro Labs &bull; Built for SkillMe Full Stack Internship (Week 2)</p>
+      <p>&copy; 2026 Amos Solomanraj Nadar &bull; Zunaro Labs &bull; Built for SkillMe Full Stack Internship (Week 3)</p>
     </div>
   </footer>
 
