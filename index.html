@@ -3,25 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amos Solomanraj Nadar | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Amos Solomanraj Nadar — Full-Stack Developer and Founder of Zunaro Labs building Firebase PWAs, JavaScript web apps, and automated reporting tools.">
+  <title>Amos Solomanraj Nadar | Full Stack Developer &amp; Zunaro Labs</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Keyboard Skip Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <!-- Header & Responsive Navigation -->
   <header class="site-header">
-    <nav class="navbar container">
+    <nav class="navbar container" aria-label="Primary Navigation">
       <a href="#" class="logo">
-        <span class="logo-mark">&lt;/&gt;</span> Amos<span>.dev</span>
+        <span class="logo-mark" aria-hidden="true">&lt;/&gt;</span> Amos<span>.dev</span>
       </a>
 
       <div class="nav-controls">
-        <!-- Theme Toggle Button -->
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle Dark/Light Theme">
-          <span id="theme-icon">🌙</span>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle Dark/Light Theme">
+          <span id="theme-icon" aria-hidden="true">🌙</span>
         </button>
 
-        <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation" aria-expanded="false">
+        <button type="button" class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
           <span></span>
           <span></span>
           <span></span>
@@ -29,47 +35,80 @@
       </div>
 
       <ul class="nav-links" id="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Stack</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#github-repos">GitHub Repos</a></li>
-        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+        <li><a href="#about" class="nav-item">About</a></li>
+        <li><a href="#skills" class="nav-item">Stack</a></li>
+        <li><a href="#projects" class="nav-item">Projects</a></li>
+        <li><a href="#github-repos" class="nav-item">GitHub Repos</a></li>
+        <li><a href="#contact" class="nav-cta">Contact Me</a></li>
       </ul>
     </nav>
   </header>
 
   <!-- Main Content -->
-  <main>
+  <main id="main-content">
     <!-- Hero / About Section -->
     <section id="about" class="hero-wrapper">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
       <div class="about-section container">
         <div class="about-content">
           <div class="status-pill">
-            <span class="status-dot"></span>
+            <span class="status-dot" aria-hidden="true"></span>
             Available for Full-Stack Internships
           </div>
+
+          <p class="role-kicker">
+            <span class="kicker-prefix">Role //</span>
+            <span id="typed-role" class="typed-role">Full-Stack Web Developer</span><span class="cursor-blink" aria-hidden="true">|</span>
+          </p>
+
           <h1>Building fast, practical <span class="gradient-text">web apps &amp; automation</span>.</h1>
           <p class="bio">
             Hi, I'm <strong>Amos Solomanraj Nadar</strong> — a Mumbai-based full-stack developer and founder of 
             <strong>Zunaro Labs</strong>. I architect Progressive Web Apps, real-time cloud dashboards, and 
             automated reporting pipelines using Firebase, JavaScript, and Google Apps Script.
           </p>
+
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">Explore Projects &darr;</a>
-            <a href="https://github.com/amos574" target="_blank" rel="noopener" class="btn btn-outline">GitHub (@amos574)</a>
+            <a href="#projects" class="btn btn-primary btn-glow">Explore Projects &darr;</a>
+            <a href="https://github.com/amos574" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub (@amos574)</a>
+          </div>
+
+          <!-- Quick Proof Highlights -->
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">6+</span>
+              <span class="metric-label">Real Builds &amp; Tools</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">Live API</span>
+              <span class="metric-label">GitHub Repo Sync</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">90+</span>
+              <span class="metric-label">Lighthouse Score</span>
+            </div>
           </div>
         </div>
 
         <div class="about-image">
+          <div class="image-orbit" aria-hidden="true"></div>
           <div class="image-ring">
-            <img src="AMOS.png" alt="Portrait of Amos Solomanraj Nadar">
+            <img src="AMOS.png" alt="Portrait photograph of Amos Solomanraj Nadar, Full-Stack Developer" width="250" height="250">
+          </div>
+          <div class="floating-badge">
+            <span class="badge-icon" aria-hidden="true">⚡</span>
+            <span>Zunaro Labs</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Core Tech Stack Strip -->
-    <section id="skills" class="skills-strip">
+    <section id="skills" class="skills-strip" aria-label="Technical Skills">
       <div class="container skills-inner">
         <span class="skills-label">TOOLS &amp; STACK</span>
         <div class="skills-list">
@@ -83,8 +122,8 @@
       </div>
     </section>
 
-    <!-- Dynamic Featured Projects Section (Week 2) -->
-    <section id="projects" class="projects-section">
+    <!-- Dynamic Featured Projects Section -->
+    <section id="projects" class="projects-section reveal">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow">PORTFOLIO SHOWCASE</span>
@@ -92,19 +131,19 @@
           <p>Filter by technology stack to explore live deployments and automation tools.</p>
         </div>
 
-        <div class="filter-bar" id="filter-bar">
-          <button class="filter-btn active" data-filter="All">All Projects</button>
-          <button class="filter-btn" data-filter="Firebase">Firebase / PWA</button>
-          <button class="filter-btn" data-filter="Automation">Automation</button>
-          <button class="filter-btn" data-filter="JavaScript">JavaScript</button>
+        <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="All">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="Firebase">Firebase / PWA</button>
+          <button type="button" class="filter-btn" data-filter="Automation">Automation</button>
+          <button type="button" class="filter-btn" data-filter="JavaScript">JavaScript</button>
         </div>
 
         <div class="projects-grid" id="projects-container"></div>
       </div>
     </section>
 
-    <!-- Live GitHub Repositories Section (Week 3) -->
-    <section id="github-repos" class="repos-section">
+    <!-- Live GitHub Repositories Section -->
+    <section id="github-repos" class="repos-section reveal">
       <div class="container">
         <div class="section-header">
           <span class="section-eyebrow">LIVE GITHUB API FEED</span>
@@ -112,42 +151,99 @@
           <p>Public repositories fetched live from <code>api.github.com/users/amos574/repos</code>.</p>
         </div>
 
-        <!-- Stretch Goal: Dynamic Language Filter Dropdown -->
         <div class="repo-controls">
-          <label for="language-filter" class="sr-only">Filter by language</label>
-          <select id="language-filter" class="language-select" aria-label="Filter repositories by programming language">
+          <label for="language-filter" class="sr-only">Filter repositories by programming language</label>
+          <select id="language-filter" class="language-select">
             <option value="All">All Languages</option>
           </select>
         </div>
 
-        <!-- Loading & Error Status Message -->
         <div id="repos-status" class="repos-status" role="status" aria-live="polite">
           Loading repositories from GitHub...
         </div>
 
-        <!-- Live Repo Cards Container -->
         <div class="repos-grid" id="repos-container"></div>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section container">
-      <div class="contact-box">
-        <span class="section-eyebrow">LET'S CONNECT</span>
-        <h2>Ready to build your next web product?</h2>
-        <p>Open to full-stack software engineering internships, freelance web builds, and technical collaborations.</p>
-        <div class="contact-links">
-          <a href="mailto:amossalomonrajnadar@gmail.com" class="btn btn-primary">Send an Email</a>
-          <a href="https://github.com/amos574" target="_blank" rel="noopener" class="btn btn-outline">View GitHub Profile</a>
+    <!-- Validated Contact Section -->
+    <section id="contact" class="contact-section container reveal">
+      <div class="contact-wrapper">
+        <div class="contact-intro">
+          <span class="section-eyebrow">LET'S CONNECT</span>
+          <h2>Ready to build your next web product?</h2>
+          <p>
+            Open to full-stack software engineering internships, freelance web builds, and technical collaborations. 
+            Send a message below or reach out directly via email or GitHub.
+          </p>
+          <div class="direct-links">
+            <a href="mailto:amossalomonrajnadar@gmail.com" class="btn btn-outline">amossalomonrajnadar@gmail.com</a>
+            <a href="https://github.com/amos574" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub (@amos574)</a>
+          </div>
         </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contact-name">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="contact-name"
+              name="name"
+              placeholder="e.g. Priya Sharma"
+              autocomplete="name"
+              aria-describedby="name-error"
+              required
+            >
+            <span class="field-error" id="name-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              placeholder="e.g. priya@company.com"
+              autocomplete="email"
+              aria-describedby="email-error"
+              required
+            >
+            <span class="field-error" id="email-error" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <div class="label-row">
+              <label for="contact-message">Project Details / Message <span class="required-mark" aria-hidden="true">*</span></label>
+              <span id="char-count" class="char-count">0 / 20 min chars</span>
+            </div>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="4"
+              placeholder="Tell me about your project, internship opportunity, or timeline (minimum 20 characters)..."
+              aria-describedby="message-error"
+              required
+            ></textarea>
+            <span class="field-error" id="message-error" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-glow btn-submit">Send Message &rarr;</button>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
       </div>
     </section>
   </main>
 
+  <!-- Floating Back to Top Button -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top" title="Back to Top">
+    &uarr;
+  </button>
+
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Amos Solomanraj Nadar &bull; Zunaro Labs &bull; Built for SkillMe Full Stack Internship (Week 3)</p>
+      <p>&copy; 2026 Amos Solomanraj Nadar &bull; Zunaro Labs &bull; Built for SkillMe Full Stack Internship</p>
     </div>
   </footer>
 
